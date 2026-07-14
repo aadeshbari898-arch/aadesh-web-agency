@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadesh Web Agency | Premium Web Developer Portfolio</title>
+    <!-- Tailwind CSS for Ultra-Premium Styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom Modern Marquee Animation */
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans selection:bg-cyan-500 selection:text-slate-900">
+
+    <!-- Premium Announcement Marquee -->
+    <div class="bg-gradient-to-r from-cyan-600 to-blue-700 text-slate-950 py-2 overflow-hidden whitespace-nowrap font-bold text-xs sm:text-sm tracking-wide shadow-inner">
+        <div class="inline-block animate-marquee uppercase">
+            🔥 Special Offer: Get Your Premium Website Custom Built Within 3-7 Days! • 100% Mobile Responsive Designs • Free SSL Certificate Included • Contact Now for a Custom Quote! • 🔥
+        </div>
+    </div>
+
+    <!-- Premium Navbar -->
+    <header class="p-5 bg-slate-900/80 backdrop-blur-md flex justify-between items-center sticky top-0 z-50 border-b border-slate-800 shadow-xl">
+        <h1 class="text-xl sm:text-2xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 m-0">AADESH WEB AGENCY</h1>
+        <nav class="space-x-6 text-sm sm:text-base">
+            <a href="#about" class="hover:text-cyan-400 transition font-medium">About</a>
+            <a href="#work" class="hover:text-cyan-400 transition font-medium">Designs</a>
+            <a href="#contact" class="bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 px-5 py-2.5 rounded-full font-bold shadow-lg shadow-cyan-500/20 hover:scale-105 transition duration-300">Hire Me</a>
+        </nav>
+    </header>
+
+    <!-- Hero / About Section with Your Photo -->
+    <section id="about" class="py-20 px-5 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <!-- Text Details -->
+        <div class="space-y-6 order-2 md:order-1 text-center md:text-left">
+            <div class="inline-block bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs px-3 py-1.5 rounded-full font-bold uppercase tracking-widest animate-pulse">
+                Available for Projects
+            </div>
+            <h2 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
+                Crafting High-End <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Digital Experiences</span>
+            </h2>
+            <p class="text-slate-400 text-lg leading-relaxed max-w-xl">
+                Hi, I'm Aadesh. With **2+ years of experience**, I build ultra-fast, clean, and premium websites tailored perfectly to scale your business.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start pt-2">
+                <div class="bg-slate-900 border border-slate-800 px-4 py-3 rounded-xl shadow-md">
+                    <span class="block text-2xl font-extrabold text-cyan-400">2+ Years</span>
+                    <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Experience</span>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 px-4 py-3 rounded-xl shadow-md">
+                    <span class="block text-2xl font-extrabold text-blue-500">100%</span>
+                    <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Your Working Photo Link from ImgBB -->
+        <div class="order-1 md:order-2 flex justify-center">
+            <div class="relative group">
+                <!-- Outer Glowing Effect -->
+                <div class="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-3xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
+                <!-- Image Container -->
+                <div class="relative bg-slate-900 p-3 rounded-3xl border border-slate-800 shadow-2xl">
+                    <img src="https://i.ibb.co/j9h3QHvG/IMG-20260221-WA0000.jpg" alt="Aadesh - Web Developer" class="w-72 h-96 object-cover rounded-2xl shadow-inner object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Designs Section -->
+    <section id="work" class="py-20 px-5 max-w-6xl mx-auto border-t border-slate-900">
+        <h3 class="text-3xl sm:text-4xl font-black text-center mb-2">Explore Premium Pre-made Concepts</h3>
+        <p class="text-center text-slate-500 mb-16 text-base max-w-md mx-auto">Pick a baseline layout. I will customize it entirely according to your brand needs.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Card 1: Restaurant -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-xl border border-slate-800/60 hover:border-slate-700 transition duration-300 flex flex-col justify-between group">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600" alt="Restaurant Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-amber-500/90 text-slate-950 text-xs px-2.5 py-1 rounded font-bold uppercase">Food & Cafe</div>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h4 class="text-xl font-bold tracking-tight">Luxury Restaurant Website</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Elegant layout with digital menu display, reservation desk design, and google maps integration.</p>
+                    <button onclick="setRequirement('Luxury Restaurant Design')" class="w-full bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 font-bold py-2.5 rounded-xl transition duration-300 text-sm cursor-pointer">Select This Layout</button>
+                </div>
+            </div>
+
+            <!-- Card 2: Gym -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-xl border border-slate-800/60 hover:border-slate-700 transition duration-300 flex flex-col justify-between group">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600" alt="Gym Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-red-500/90 text-white text-xs px-2.5 py-1 rounded font-bold uppercase">Fitness & Gym</div>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h4 class="text-xl font-bold tracking-tight">Modern Fitness & Gym Club</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Aggressive bold layout built to show training plans, trainers, schedule, and subscription costs.</p>
+                    <button onclick="setRequirement('Gym & Fitness Design')" class="w-full bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 font-bold py-2.5 rounded-xl transition duration-300 text-sm cursor-pointer">Select This Layout</button>
+                </div>
+            </div>
+
+            <!-- Card 3: Business -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-xl border border-slate-800/60 hover:border-slate-700 transition duration-300 flex flex-col justify-between group">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=600" alt="Corporate Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-blue-500/90 text-white text-xs px-2.5 py-1 rounded font-bold uppercase">Corporate</div>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h4 class="text-xl font-bold tracking-tight">Corporate Business Website</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Clean, minimal elite layout designed for agencies, law firms, and tech startups to establish global trust.</p>
+                    <button onclick="setRequirement('Corporate Business Design')" class="w-full bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 font-bold py-2.5 rounded-xl transition duration-300 text-sm cursor-pointer">Select This Layout</button>
+                </div>
+            </div>
+
+            <!-- Card 4: E-Commerce -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-xl border border-slate-800/60 hover:border-slate-700 transition duration-300 flex flex-col justify-between group">
+                <div class="h-56 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=600" alt="E-Commerce Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-cyan-500/90 text-slate-950 text-xs px-2.5 py-1 rounded font-bold uppercase">E-Commerce Store</div>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h4 class="text-xl font-bold tracking-tight">Advanced E-Commerce Store</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Fully featured layouts ready for multi-product listings, filters, smart cart architectures, and checkouts.</p>
+                    <button onclick="setRequirement('Advanced E-Commerce Store')" class="w-full bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 font-bold py-2.5 rounded-xl transition duration-300 text-sm cursor-pointer">Select This Layout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Requirement Form -->
+    <section id="contact" class="py-16 px-6 max-w-3xl mx-auto bg-slate-900 my-16 rounded-3xl shadow-2xl border border-slate-800 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 rounded-full blur-2xl"></div>
+        <h3 class="text-3xl font-black text-center mb-2 tracking-tight">Kickstart Your Project</h3>
+        <p class="text-center text-slate-400 mb-10 text-sm">Tell me what you need, and I will connect with you on your Gmail with a tailored quote.</p>
+        
+        <!-- Web3Forms API Integration -->
+        <form action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+            
+            <!-- !!! APNA WEB3FORMS ACCESS KEY YAHAN DAALEIN !!! -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Your Full Name</label>
+                    <input type="text" name="name" required class="w-full p-3.5 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:border-cyan-400 text-sm transition">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Your Gmail Address</label>
+                    <input type="email" name="email" required class="w-full p-3.5 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:border-cyan-400 text-sm transition">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Selected Baseline Layout</label>
+                    <select id="webType" name="website_type" required class="w-full p-3.5 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:border-cyan-400 text-sm transition">
+                        <option value="">-- Choose Type --</option>
+                        <option value="Luxury Restaurant Design">Luxury Restaurant Website</option>
+                        <option value="Gym & Fitness Design">Modern Gym & Fitness Club</option>
+                        <option value="Corporate Business Design">Corporate Business Website</option>
+                        <option value="Advanced E-Commerce Store">Advanced E-Commerce Store</option>
+                        <option value="Custom Project">Other Custom Project</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Expected Delivery Timeline</label>
+                    <select name="duration" required class="w-full p-3.5 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:border-cyan-400 text-sm transition">
+                        <option value="Urgent (1-3 Days)">Urgent (1-3 Days)</option>
+                        <option value="Standard (1 Week)">Standard (1 Week)</option>
+                        <option value="Flexible (2+ Weeks)">Flexible (2+ Weeks)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Project Brief / Specific Custom Features</label>
+                <textarea name="message" rows="4" placeholder="Mention features like: Online Ordering, Payment methods, Gallery, Number of Pages, etc..." class="w-full p-3.5 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:border-cyan-400 text-sm transition"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 py-4 rounded-xl font-extrabold text-base shadow-lg shadow-cyan-500/10 hover:scale-[1.01] transition duration-300 cursor-pointer">Submit Requirements via Mail</button>
+        </form>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="text-center py-10 text-xs text-slate-600 border-t border-slate-900/60 bg-slate-950">
+        <p class="font-medium tracking-widest">&copy; 2026 AADESH WEB AGENCY. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS to scroll and auto-select option -->
+    <script>
+        function setRequirement(type) {
+            document.getElementById('webType').value = type;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
